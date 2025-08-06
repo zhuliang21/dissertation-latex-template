@@ -230,6 +230,14 @@ These files automatically generate their content and should not be manually edit
 **Problem**: List of Figures/Tables empty
 **Solution**: Make sure your figures/tables have `\caption{}` and `\label{}` commands
 
+## Legal and Compliance Notes
+
+**Disclaimer**: This template follows publicly available ProQuest formatting requirements and academic standards. It is provided for educational and research purposes. Users are responsible for ensuring compliance with their institution's specific requirements.
+
+**Format Compliance**: This template implements publicly documented formatting standards. The LaTeX code is original work and does not copy any proprietary content from ProQuest or other sources.
+
+**No Warranty**: This template is provided "as is" without warranty of any kind. Users should verify all formatting requirements with their institution before submission.
+
 ## Support
 
-This template is based on official ProQuest requirements. For questions about formatting requirements, refer to the guidelines in the `proquest_format/` directory.
+This template is based on publicly available ProQuest formatting requirements. For questions about specific formatting requirements, refer to the guidelines in the `proquest_format/` directory or consult your institution's graduate school.
