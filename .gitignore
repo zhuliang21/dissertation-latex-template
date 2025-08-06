@@ -1,0 +1,85 @@
+# LaTeX auxiliary files
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.lof
+*.lot
+*.dvi
+*.nav
+*.snm
+*.vrb
+*.xdv
+
+# Bibliography auxiliary files
+*.brf
+*.run.xml
+*.bcf
+
+# Build directories
+build/
+out/
+dist/
+
+# PDF outputs (comment out if you want to track PDFs)
+*.pdf
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*~
+
+# Editor temporary files
+*.swp
+*.swo
+*.tmp
+*~
+.vscode/
+.idea/
+*.sublime-*
+
+# Backup files
+*.bak
+*.backup
+*_backup.*
+
+# Archive files
+*.zip
+*.tar
+*.tar.gz
+*.rar
+
+# Log files
+*.log
+*.err
+
+# Cache directories
+.cache/
+__pycache__/
+
+# Node modules (if using any web tools)
+node_modules/
+
+# Python virtual environment (if using any Python tools)
+venv/
+env/
+.env
+
+# Personal notes and drafts
+notes/
+drafts/
+personal/
+
+# Temporary directories
+temp/
+tmp/

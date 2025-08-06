@@ -1,0 +1,117 @@
+\documentclass[12pt]{report}
+
+%---- Preamble ----%
+%---- Load packages ----%
+
+\usepackage[utf8]{inputenc}                 % For input encoding
+\usepackage{setspace}                       % For line spacing
+\usepackage{booktabs}                       % For improved table layout
+\usepackage{threeparttable}                 % For table notes
+\usepackage{caption}                        % For improved caption layout
+\usepackage{siunitx}                        % For improved table alignment
+\usepackage{xcolor}                         % For colors in text
+\usepackage{graphicx}                       % For including images
+\usepackage{tikz}                           % For drawing diagrams
+\usetikzlibrary{arrows.meta, positioning}   % For relative positioning
+\usetikzlibrary{decorations.pathreplacing}  % For braces in tikz
+\usepackage{amsmath}                        % For advanced math typesetting
+\usepackage{float}                          % For improved float positioning
+\usepackage{dcolumn}                        % For improved table alignment
+\usepackage[margin=1in]{geometry}           % For page layout settings
+\usepackage{multirow}                       % For multirow cells in tables
+\usepackage{tocloft}                        % For table of contents formatting
+\usepackage{fancyhdr}                       % For header/footer formatting
+
+% Link settings (ProQuest allows hyperlinks)
+\usepackage{hyperref}                       % For hyperlinks
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    citecolor=blue, 
+}
+\usepackage[authoryear]{natbib}             % For bibliography and citations           
+\usepackage{comment}                        % For comment entire paragraphs         
+
+%---- Font Settings ----%
+\usepackage{mathptmx}                       % Times New Roman with math support
+\usepackage[T1]{fontenc}                    % Better font encoding
+
+%---- ProQuest Formatting Settings ----%
+\doublespacing
+\setlength{\parindent}{5ex}                 % 5 space paragraph indentation
+
+%---- Document metadata ----
+\title{Your Dissertation Title Here}
+\author{Your Full Name}
+\date{\the\year}
+
+%---- Start the document ----%
+\begin{document}
+
+%---- Title Page (unnumbered) ----%
+\input{preliminary/title_page.tex}
+
+%---- Preliminary Pages (Roman numerals) ----%
+\pagenumbering{roman}
+\setcounter{page}{2}
+
+%---- Signature Page (page ii) ----%
+\input{preliminary/signature_page.tex}
+
+%---- Abstract (page iii) ----%
+\input{preliminary/abstract_formal.tex}
+
+%---- Table of Contents ----%
+\input{preliminary/table_of_contents.tex}
+
+%---- List of Figures ----%
+\input{preliminary/list_of_figures.tex}
+
+%---- List of Tables ----%
+\input{preliminary/list_of_tables.tex}
+
+%---- List of Abbreviations (optional) ----%
+% Uncomment the next line if you want to include a list of abbreviations
+% \input{preliminary/list_of_abbreviations.tex}
+
+%---- Dedication (optional) ----%  
+% Uncomment the next line if you want to include a dedication page
+% \input{preliminary/dedication.tex}
+
+%---- Acknowledgments (optional) ----%
+\input{preliminary/acknowledgments.tex}
+
+\clearpage
+
+%---- Main Body (Arabic numerals starting from 1) ----%
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+%---- Main Chapters ----
+\chapter{Introduction}\label{ch:introduction}
+\input{chapters/introduction.tex}
+
+\chapter{Literature Review}\label{ch:literature}
+\input{chapters/literature.tex}
+
+\chapter{Methodology}\label{ch:methodology}
+\input{chapters/methodology.tex}
+
+\chapter{Results}\label{ch:results}
+\input{chapters/results.tex}
+
+\chapter{Conclusion}\label{ch:conclusion}
+\input{chapters/conclusion.tex}
+
+%---- Bibliography ----
+\singlespacing % Single spacing for bibliography
+\bibliographystyle{aer}
+\bibliography{bibliography}
+
+%---- Appendix (last section) ----
+\appendix
+\chapter{Additional Tables and Figures}\label{app:additional}
+\singlespacing % ProQuest requires single spacing for appendix
+\input{appendix/additional_tables.tex}
+%---- End the document ----%
+\end{document} 

@@ -1,0 +1,22 @@
+% Research Framework Diagram
+\begin{tikzpicture}[
+    box/.style={rectangle, draw, fill=blue!20, minimum width=2cm, minimum height=1cm, text centered},
+    arrow/.style={->, thick}
+]
+    % Define nodes
+    \node[box] (theory) at (0,0) {Theory};
+    \node[box] (hypothesis) at (4,0) {Hypothesis};
+    \node[box] (data) at (0,-2) {Data};
+    \node[box] (analysis) at (4,-2) {Analysis};
+    \node[box] (results) at (2,-4) {Results};
+    
+    % Draw arrows
+    \draw[arrow] (theory) -- (hypothesis);
+    \draw[arrow] (hypothesis) -- (analysis);
+    \draw[arrow] (data) -- (analysis);
+    \draw[arrow] (theory) -- (data);
+    \draw[arrow] (analysis) -- (results);
+    
+    % Add labels
+    \node[above] at (2,0.5) {\textbf{Research Framework}};
+\end{tikzpicture}
